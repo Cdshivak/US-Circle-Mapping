@@ -2,6 +2,15 @@
 
 Offline browser extension. Enter a US location and a radius in miles; get 5–10 nearby cities with ZIP codes.
 
+## Install in Chrome (from GitHub)
+1. Click the green **Code** button → **Download ZIP** (or download the zip from **Releases**), then unzip it.
+2. Open `chrome://extensions` in Chrome.
+3. Turn on **Developer mode** (top-right).
+4. Click **Load unpacked** and select the unzipped folder that contains `manifest.json` (not a parent folder).
+5. Click the puzzle-piece icon in the toolbar and pin **US Circle Mapping**.
+
+Updating: download the new zip, replace the folder, then click the refresh icon on the extension's card in `chrome://extensions`. Works the same in Edge (`edge://extensions`) and Brave.
+
 ## Behavior
 - **Input:** `City, ST` (`Austin, TX`, `New york, NY`, `St. Louis MO`), a bare city name (resolved only if unambiguous or a major city), or a 5-digit ZIP (ZIP+4 accepted).
 - **Radius:** miles, greater than 0, **maximum 100**.
